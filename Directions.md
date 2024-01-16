@@ -76,7 +76,7 @@ This is an example of mine
 ```
 *Fallout 4 is not fully supported yet.
 
-**[Additional Features list](https://www.nexusmods.com/skyrimspecialedition/articles/4716)
+**[Additional Features list](https://github.com/Michael-wigontherun/ESLifyEverything/wiki/Additional-Features-list)
 
 ## Directions
 1.  Run xEdit and compact what ever mods you want, THAT CAN BE ESLIFIED, and set the esl flag on the plugin.

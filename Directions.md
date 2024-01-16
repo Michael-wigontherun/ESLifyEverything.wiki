@@ -131,7 +131,7 @@ It will check for plugins that require the Compacted Mod's you selected, then ch
 
 Any output will depend on your output configuration. Priority is from 1 will win over all below in choosing an output location is this
 
-1. Custom output location defined inside of "Properties\CustomPluginOutputLocations.json", see [Additional Features list](https://www.nexusmods.com/skyrimspecialedition/articles/4716) article under CustomPluginOutputLocations.json
+1. Custom output location defined inside of "Properties\CustomPluginOutputLocations.json", see [Additional Features list](https://github.com/Michael-wigontherun/ESLifyEverything/wiki/Additional-Features-list) article under CustomPluginOutputLocations.json
 
 2. "OutputPluginsToSeperateFolders" will output to separate folders into your MO2ModFolder.
 

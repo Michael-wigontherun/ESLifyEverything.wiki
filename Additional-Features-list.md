@@ -61,7 +61,7 @@ It is a json string list
 ## Create your own Data File Configurations
 If a new mod comes around that is not covered by what I have currently, you can create a Mod Connection for ESLify Everything.
 
-See this for details: [Create your own Data File Configurations](https://www.nexusmods.com/skyrimspecialedition/articles/4536)
+See this for details: [Create your own Data File Configurations](https://github.com/Michael-wigontherun/ESLifyEverything/wiki/Create-your-own-Data-File-Configurations)
 
 You are not allowed to add files that overwrite my base files.
 

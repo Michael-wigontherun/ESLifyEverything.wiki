@@ -70,4 +70,4 @@ Please notify me if you create and upload a new Connection File. I want to add a
 You can still always ask me to add support officially and I will add it if it needs it.
 
 ## ESLify Split
-See [ESLify Split - Directions](https://www.nexusmods.com/skyrimspecialedition/articles/4627)
+See [ESLify Split - Directions](https://github.com/Michael-wigontherun/ESLifyEverything/wiki/ESLify-Split-‐-Directions)

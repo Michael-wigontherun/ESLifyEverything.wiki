@@ -16,7 +16,7 @@
 
 The "ESLifyEverything" folder doesn't need to be included inside of SSEEdit's folder, but I place it there with the rest of my tools based on SSEEdit's data.
 
-### You can really install ESLify Everything anywhere except inside the data folder.
+**You can really install ESLify Everything anywhere except inside the data folder.**
 
 2. ESLify Everything will generate a new AppSettings.json on your first run and future updates it will update with your current settings, so you wont need to redo it each time.
 

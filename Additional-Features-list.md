@@ -6,7 +6,7 @@ Simply place the .psc files inside the "OverrideSourceCode" it should be located
 See [Command Line Arguments](https://github.com/Michael-wigontherun/ESLifyEverything/wiki/Command-Line-Arguments)
 
 ## zMerge Support
-See [ESLify Everything zMerge Support](https://www.nexusmods.com/skyrimspecialedition/articles/4599)
+See [ESLify Everything zMerge Support](https://github.com/Michael-wigontherun/ESLifyEverything/wiki/ESLify-Everything-zMerge-Support-and-MergifyBashTags)
 
 ## Compaction Feature
 ESLify Everything can handle Plugin files as well as Data Files and BSAs

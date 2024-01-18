@@ -69,17 +69,20 @@ New Cells and World space
 Reason) New Cells and World space are the only two that still can not be eslified. Due to an engine bug making mods that edit that new cell loaded from a plugin in ESL space not get loaded.
 
 How to tell) Open xEdit, and apply the script "Find ESP plugins which could be turned into ESL", You usually will only see three defferent messeges on them.
-(Insert 3messeges.png)
-the messeges that will tell you this might not be a plugin you can eslify is
+![](https://github.com/Michael-wigontherun/ESLifyEverything/blob/main/ESLify%2C%20For%20people%20who%20actually%20want%20to%20understand/3messeges.png)
+
+the messages that will tell you this might not be a plugin you can eslify is
    
 "Warning: Plugin has new CELL(s) which won't work when turned into ESL and overridden by other mods due to the game bug"
-(Insert SOMexample.png)
+![](https://github.com/Michael-wigontherun/ESLifyEverything/blob/main/ESLify%2C%20For%20people%20who%20actually%20want%20to%20understand/SOMexample.png)
 
 SOM.esp is from the mod Simple Outfit Manager, it contains a cell that it uses to store containers. This flags as a mod that might not work when compacted.
 But the Cell is unreachable except by using the a console command and no other mod is going to add anything to it, or at least should add anything to it. So its relitivly safe to eslify.
 
 The same warning will pop up from if it detects a world space because it also adds cells to said worldspace. Its also nessessary to check if the plugin has a worldspace header
-(insert worldspace.png)
+
+![](https://github.com/Michael-wigontherun/ESLifyEverything/blob/main/ESLify%2C%20For%20people%20who%20actually%20want%20to%20understand/worldspace.png)
+
 Usually if its a mod that adds a new worldspace it likely will have more then that 2048 form budget.
 
 SKSE mods with hardcoded formIDs inside the DLL
@@ -89,7 +92,7 @@ How to tell) The only way to tell is finding the source code. Many mod authors u
 
 If they do, go one by one through the .cpp files using ctrl+F searching for the plugin name, I am using source code from [Loki's Poise mod](https://github.com/LokiWasTaken/POISE-Stagger-Overhaul-SKSE/blob/main/src/POISE/PoiseMod.cpp)﻿ for this example
 
-(insert hardcodedlokiform.png)
+![](https://github.com/Michael-wigontherun/ESLifyEverything/blob/main/ESLify%2C%20For%20people%20who%20actually%20want%20to%20understand/hardcodedlokiform.png)
 
 The underline in Green﻿ is ok because it wont be changed when compacted, but what is underlined in red is not because it will be compacted because it is outside the Hex range of 800 and FFF.
 
@@ -102,10 +105,12 @@ Master plugins
 Reason) It likly is either too large or required by alot of other mods,
 
 How to tell) If it is a .esm file extention or if it has a ESM flag
-(insert masterflag.png)
+
+![](https://github.com/Michael-wigontherun/ESLifyEverything/blob/main/ESLify%2C%20For%20people%20who%20actually%20want%20to%20understand/masterFlag.png)
 
 Does not mean they can't many modders that make patches for base skyrim make them a .esm plugin or flag them as a esm, in order to enforce the mod not to overwrite anything else. That is why the "Unofficial Skyrim Modders Patch.esp" should always be at the top right under Skyrim and its DLCs
-(insert usmp.png)
+
+![](https://github.com/Michael-wigontherun/ESLifyEverything/blob/main/ESLify%2C%20For%20people%20who%20actually%20want%20to%20understand/usmp.png)
 
 Mods that are required by manyother mods that dont use something like SPID to distribute amor or need to be patched with many other mods
 Reason) you will need to reinstall the file and re-compact and eslify the mod to update the forms inside the plugin
@@ -128,17 +133,23 @@ How to tell) Check its files and archive and see how frequintly they update the 
 
 How to tell) Check using the "New Cells and World space" method, run "Find ESP plugins which could be turned into ESL", and if it comes up with:
 
-(insert skyhavenlog.png)
+![](https://github.com/Michael-wigontherun/ESLifyEverything/blob/main/ESLify%2C%20For%20people%20who%20actually%20want%20to%20understand/skyhavenlog.png)
+
 "Can be turned into ESL by adding ESL flag in TES4 header" then all it needs is you to set the ESL flag in the header file.
-(insert seteslskyhaven.png)
+
+![](https://github.com/Michael-wigontherun/ESLifyEverything/blob/main/ESLify%2C%20For%20people%20who%20actually%20want%20to%20understand/seteslskyhaven.png)
 
 or
 
-(insert WardsFunctionalitiesExtendedlog.png)
+![](https://github.com/Michael-wigontherun/ESLifyEverything/blob/main/ESLify%2C%20For%20people%20who%20actually%20want%20to%20understand/WardsFunctionalitiesExtendedlog.png)
+
 "Can be turned into ESL by compacting FormIDs first, then adding ESL flag in TES4 header" then you only need to compact forms
-(insert WardsFunctionalitiesExtendedcompactform.png)
+
+![](https://github.com/Michael-wigontherun/ESLifyEverything/blob/main/ESLify%2C%20For%20people%20who%20actually%20want%20to%20understand/WardsFunctionalitiesExtendedcompactform.png)
+
 and then set the esl flag
-(insert WardsFunctionalitiesExtendedsetesl.png)
+
+![](https://github.com/Michael-wigontherun/ESLifyEverything/blob/main/ESLify%2C%20For%20people%20who%20actually%20want%20to%20understand/WardsFunctionalitiesExtendedsetesl.png)
 
 then run ESLify Everything to fix any hard coded formIDs
 
@@ -156,6 +167,8 @@ it would use the formIDs of the armor to add it to the Housecarls, This would ou
 For this we are using the mod "Caesia Follower - Borne of Magic - Revamped" the plugin file is named "CaesiaFollower.esp"
 So open the mod arcive or folder in MO2
 
+![](https://github.com/Michael-wigontherun/ESLifyEverything/blob/main/ESLify%2C%20For%20people%20who%20actually%20want%20to%20understand/CaesiaFaceGenandVoiceExample.png)
+
 and check for a folder in side of the arcive at "meshes\actors\facegendata\facegeom", inside we will find a folder called "CaesiaFollower.esp" and inside of that it will have "00000D62.nif", this is Caesia's formID.
 Behold it is a formID between 800 and FFF so this file does not need to be changed when compacting forms for ESL.
 
@@ -163,37 +176,7 @@ But for Voices you would check "sound\voice" and you will find another folder na
 "CaesiaFoll_CaesiaAlertIdle_0000762A_1.fuz" is a voice line with the form "0000762A" this will be changed and outputed with a form between 800 and FFF to the output folder
 but there are also voice files with the formIDs between 800 and FFF, "CaesiaFoll_CaesiaCombatTau_00000D9B_1.fuz". This would not be copacted so it would not have a new file outputed by ESLify Everything.
 
+# Last thing to do after eslifing a mod
+Create a SEQ file, This can not hurt you or the mod even if it really does not need it. Barrowed this image from [MaskedRPGFan](https://www.nexusmods.com/skyrimspecialedition/users/22822094)'s [ESPFE Follower](https://www.nexusmods.com/skyrimspecialedition/mods/56396) page. I only copied his image link.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![](https://i.imgur.com/VWNKUwe.png)

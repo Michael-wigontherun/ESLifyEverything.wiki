@@ -153,7 +153,7 @@ and then set the esl flag
 
 then run ESLify Everything to fix any hard coded formIDs
 
-# How to tell if ESLify Everything will output any files
+## How to tell if ESLify Everything will output any files
 
 1. First by checking if you downloaded and installed any mods that require the mod, like a mod that requires something like SPID to distribute the items
 

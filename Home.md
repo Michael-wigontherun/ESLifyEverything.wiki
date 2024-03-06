@@ -35,7 +35,7 @@ Currently Eslifies
 
 Message me via Nexus comments on this mod, or making a new issue on this mod's Github, for any other file mod data that needs to be eslified.
 
-# Directions
+## Directions
 Version 4.0.0+ directions: [Article](https://github.com/Michael-wigontherun/ESLifyEverything/wiki/Directions)
 
 ESLify Split - Directions: [Article](https://github.com/Michael-wigontherun/ESLifyEverything/wiki/ESLify-Split-‐-Directions)
